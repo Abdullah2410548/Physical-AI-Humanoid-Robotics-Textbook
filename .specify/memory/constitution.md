@@ -1,55 +1,80 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT:
+Version change: N/A (initial creation) → 1.0.0
+Modified principles: N/A (initial creation)
+Added sections: All sections (initial creation)
+Removed sections: N/A
+Templates requiring updates: ✅ .specify/templates/plan-template.md, ✅ .specify/templates/spec-template.md, ✅ .specify/templates/tasks-template.md
+Follow-up TODOs: None
+-->
+
+# AI-Native Textbook on Physical AI & Humanoid Robotics Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Technical Accuracy
+All technical concepts must align with official ROS 2, Gazebo, and NVIDIA Isaac documentation. Content must reflect current best practices and official specifications to ensure educational integrity.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Educational Clarity
+Content must be understandable for readers with a Computer Science or Robotics background. Concepts should be explained with clear examples and minimal jargon, prioritizing comprehension over complexity.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Reproducibility
+Instructions and explanations must allow students to replicate simulations conceptually. All code examples and procedures should be copy-paste ready and function as described in the text.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Embodied Intelligence Focus
+Emphasize the relationship between AI, sensors, actuators, and physics. Content must consistently connect abstract AI concepts to their physical implementations and real-world applications.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Simulation-First Approach
+Prioritize simulation environments (Gazebo, Isaac Sim) as the primary learning platform. Students should understand how to develop and test robotic systems in simulated environments before considering real-world deployment.
 
-### [PRINCIPLE_6_NAME]
+### VI. Minimalist Content
+Only essential concepts required to understand Physical AI are included. Each section must justify its inclusion based on learning objectives and student outcomes.
 
+## Content Standards
 
-[PRINCIPLE__DESCRIPTION]
+### Writing Format
+All content must be in Markdown compatible with Docusaurus. Structure must include clear headings, subheadings, and learning objectives for each section.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Code Requirements
+Code examples must be minimal, illustrative, and copy-paste ready. Each snippet should serve a clear educational purpose and be tested for functionality.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Illustrations
+Use Markdown image placeholders for diagrams and screenshots. Visual aids should enhance understanding of complex concepts and system architectures.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Citations
+All references must follow APA style where citations are required. Sources must be current and authoritative, primarily from official documentation and peer-reviewed materials.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Plagiarism Policy
+Zero tolerance for plagiarism. All content must be original or properly attributed. Third-party materials must include appropriate licensing information.
+
+## Development Workflow
+
+### Chapter Structure
+Each chapter must be 1500–2500 words with clearly defined learning objectives. Chapters should build upon each other to create a cohesive learning experience.
+
+### Review Process
+All content must undergo technical review by domain experts familiar with ROS 2, Gazebo, and NVIDIA Isaac. Educational effectiveness must be validated through peer review.
+
+### Quality Gates
+Content must pass accuracy verification against official documentation, clarity assessment by target audience representatives, and reproducibility testing of all code examples.
+
+## Scope Constraints
+
+### In Scope
+- Educational content on Physical AI and Humanoid Robotics
+- ROS 2 as the robotic middleware framework
+- Gazebo and NVIDIA Isaac for simulation environments
+- Conceptual understanding of embodied intelligence
+- Simulation-first learning approach
+
+### Out of Scope
+- Hardware setup guides beyond conceptual explanation
+- Deep SDK or production-level implementation details
+- UI/UX development
+- Web or backend services
+- Full robotics control stacks
+- Real-world hardware deployment procedures
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution governs all content creation and review processes for the AI-Native Textbook project. All contributions must comply with these principles and standards. Amendments require documentation of changes, approval by project maintainers, and a migration plan for existing content.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-14 | **Last Amended**: 2026-01-14
